@@ -35,6 +35,8 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Generated newsletter outputs
-cultures_in_action_june2026.html
 *.tmp.html
 *.preview.html
+
+.claude
+.codex
